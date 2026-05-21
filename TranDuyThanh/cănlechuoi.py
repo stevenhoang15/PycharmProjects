@@ -1,0 +1,15 @@
+print("_"*10)
+word="Hoang"
+print(word.ljust(12,"-"))
+print(word.rjust(12,"-"))
+s="https://thanglong.edu.vn"
+print("https://thanglong.edu.vn")
+print(len(s))
+print(s.__len__())
+print(s.upper())
+print(s.lower())
+print(s)
+print(word.rjust(24,"-"))
+print(word.rjust(10,'-'))
+print(word.ljust(10,'+'))
+print(word.center(12,'-'))
